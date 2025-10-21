@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": 3,
+      "name": "Electric Guitar",
+      "description": "Ibanez Gio"
+    },
+    {
+      "id": 4,
+      "name": "Keyboard",
+      "description": "Mechanical Keyboard"
+    }
+  ]
+}

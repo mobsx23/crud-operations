@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CRUD Viewer</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header style="text-align:center; margin-bottom: 20px;">
+            <h1 style="font-size: 1.8rem; font-weight: 700; color: #1e293b;">CRUD</h1>
+            <p style="color: #64748b; margin-top: 6px;">Manage your data with ease — Create, Read, Update, and Delete
+                items.</p>
+        </header>
+
+        <form id="create-form">
+            <input id="name" type="text" placeholder="Enter item name..." required />
+            <input id="description" type="text" placeholder="Add a short description..." />
+            <button type="submit">+ Add Item</button>
+        </form>
+
+        <div style="overflow-x: auto;">
+            <table id="items-table">
+                <thead>
+                    <tr>
+                        <th style="width: 60px;">ID</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th style="width: 140px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="editModal" class="modal hidden">
+        <div class="modal-content">
+            <h3 style="margin-bottom: 10px; font-size: 1.1rem;">✏️ Edit Item</h3>
+            <input id="edit-name" type="text" placeholder="Edit name" style="margin-bottom: 8px; width: 100%;" />
+            <input id="edit-description" type="text" placeholder="Edit description"
+                style="margin-bottom: 16px; width: 100%;" />
+            <div style="display: flex; justify-content: flex-end; gap: 10px;">
+                <button id="cancel-edit" style="background: #e2e8f0; color: #334155;">Cancel</button>
+                <button id="save-edit">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
